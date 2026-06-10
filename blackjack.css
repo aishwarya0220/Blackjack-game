@@ -1,0 +1,54 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-image: url("bj-bg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#heading {
+    color: goldenrod;
+    text-align: center;
+}
+
+.hero {
+    color:white;
+    text-align: center;
+    font-style: italic;
+}
+
+#start {
+    background-color: goldenrod;
+    width: 140px;
+    height: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+}
+
+#start:hover {
+    background-color: rgb(182, 145, 51);
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+#newcard {
+    background-color: goldenrod;
+    width: 140px;
+    height: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 5px;
+}
+
+#newcard:hover {
+    background-color: rgb(182, 145, 51);
+}
